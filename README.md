@@ -50,10 +50,3 @@ Confira meus projetos e experimentos nos repositórios:
 
 ---
 
-<div align="center">
-
-### ⭐ Obrigado por visitar meu perfil!
-
-**Sempre aprendendo, sempre evoluindo.**
-
-</div>
